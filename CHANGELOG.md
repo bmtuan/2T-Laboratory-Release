@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.8.49 — 2026-12-02
+
+- **Báo cáo kênh:** app tự gửi số liệu theo ngày của từng kênh (lượt xem, giờ xem, doanh thu) lên Licensify Hub, chạy nền cùng chu kỳ thống kê kênh (6 giờ). Lần đầu lấy bù khoảng 2 năm, sau đó cập nhật 35 ngày gần nhất. Chỉ gửi con số và trạng thái kênh, không gửi cookie, không mở trình duyệt.
+
 ## v0.8.48 — 2026-11-26
 
 - **Quét kênh:** gặp kênh đã bị xóa (Studio chuyển sang trang kháng nghị `channel-appeal`) thì bỏ qua và quét tiếp các kênh còn lại, không dừng giữa chừng nữa. Ở trang chọn kênh sau đăng nhập, kênh bị xóa cũng được bỏ qua để chọn kênh khác; log cuối ghi rõ các kênh đã bị xóa.
