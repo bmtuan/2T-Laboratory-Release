@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.8.50 — 2026-12-02
+
+- **Báo cáo kênh:** số liệu kênh được gửi lên Licensify Hub ngay sau khi quét hoặc xóa kênh (khoảng 2 phút sau), không phải chờ 6 giờ nữa. Nếu gửi không thành công (chưa có kênh, KEY chưa được nhập, mất mạng) thì app tự thử lại sau 30 phút.
+
 ## v0.8.49 — 2026-12-02
 
 - **Báo cáo kênh:** app tự gửi số liệu theo ngày của từng kênh (lượt xem, giờ xem, doanh thu) lên Licensify Hub, chạy nền cùng chu kỳ thống kê kênh (6 giờ). Lần đầu lấy bù khoảng 2 năm, sau đó cập nhật 35 ngày gần nhất. Chỉ gửi con số và trạng thái kênh, không gửi cookie, không mở trình duyệt.
