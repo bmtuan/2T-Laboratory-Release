@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.8.51 — 2026-12-04
+
+- **Auto add âm:** thêm tuỳ chọn "Xoá bản mô tả nếu có" trong Nâng cao. Khi bật, video được xoá + add lại sẽ bị xoá mọi bản mô tả (kể cả bản đang tốt) và không add lại bản mô tả nào. Tuỳ chọn lưu riêng theo từng lịch.
+
 ## v0.8.50 — 2026-12-02
 
 - **Báo cáo kênh:** số liệu kênh được gửi lên Licensify Hub ngay sau khi quét hoặc xóa kênh (khoảng 2 phút sau), không phải chờ 6 giờ nữa. Nếu gửi không thành công (chưa có kênh, KEY chưa được nhập, mất mạng) thì app tự thử lại sau 30 phút.
