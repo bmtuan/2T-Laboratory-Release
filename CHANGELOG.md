@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.8.52 — 2026-12-04
+
+- **Thumbnail AI:** tạo được thumbnail bằng ChatGPT bên cạnh Flow — chọn ở "Thumbnail bằng AI" trong Lên lịch. Tab mới Studio → Tài khoản AI gộp tài khoản Flow và ChatGPT vào một trang (thêm nhiều tài khoản ChatGPT bằng cách đăng nhập trong Chrome, app xoay vòng giữa các tài khoản), và cho sửa prompt tạo thumbnail dùng chung cho cả hai; không sửa thì dùng prompt gốc.
+
 ## v0.8.51 — 2026-12-04
 
 - **Auto add âm:** thêm tuỳ chọn "Xoá bản mô tả nếu có" trong Nâng cao. Khi bật, video được xoá + add lại sẽ bị xoá mọi bản mô tả (kể cả bản đang tốt) và không add lại bản mô tả nào. Tuỳ chọn lưu riêng theo từng lịch.
