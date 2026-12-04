@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.8.53 — 2026-12-04
+
+- **Chèn quảng cáo:** "Vạch đầu cuối" giờ đặt vạch ở đầu video và ở đúng cuối video như khi làm tay trong YouTube Studio; thêm ô Số vạch đầu / Số vạch cuối (mặc định 1, nhiều vạch thì cách nhau 1 mili giây).
+- **Add âm:** đọc cả file nhạc nằm trong các folder con của folder nhạc.
+
 ## v0.8.52 — 2026-12-04
 
 - **Thumbnail AI:** tạo được thumbnail bằng ChatGPT bên cạnh Flow — chọn ở "Thumbnail bằng AI" trong Lên lịch. Tab mới Studio → Tài khoản AI gộp tài khoản Flow và ChatGPT vào một trang (thêm nhiều tài khoản ChatGPT bằng cách đăng nhập trong Chrome, app xoay vòng giữa các tài khoản), và cho sửa prompt tạo thumbnail dùng chung cho cả hai; không sửa thì dùng prompt gốc.
