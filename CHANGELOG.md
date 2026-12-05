@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.8.54 — 2026-12-05
+
+- **Lên lịch:** danh sách kênh được phân trang (24 / 48 / 96 kênh mỗi trang), chọn nhanh cả trang hoặc tất cả kênh đang lọc.
+- **Lên lịch:** mỗi kênh có nút xem lịch, hiện số video công khai, đã lên lịch, nháp, riêng tư, không công khai và danh sách video đã lên lịch theo từng ngày.
+- **Studio:** bảng Kênh và bảng Tài khoản được phân trang (50 / 100 / 200 dòng mỗi trang); ô chọn ở đầu bảng chọn các dòng của trang đang xem, muốn chọn hết thì bấm "Chọn cả…" trên thanh đã chọn.
+
 ## v0.8.53 — 2026-12-04
 
 - **Chèn quảng cáo:** "Vạch đầu cuối" giờ đặt vạch ở đầu video và ở đúng cuối video như khi làm tay trong YouTube Studio; thêm ô Số vạch đầu / Số vạch cuối (mặc định 1, nhiều vạch thì cách nhau 1 mili giây).
