@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.8.55 — 2026-12-07
+
+- **Add âm / Auto add âm:** thứ tự add giờ chọn một trong các cách: không ưu tiên, ưu tiên video public gần nhất, ưu tiên video ít bản thành công nhất, ưu tiên video có views 48h cao nhất (số liệu 48 giờ lấy từ YouTube Studio). Lịch và cấu hình cũ đang bật "ưu tiên video public gần nhất" hoặc "ít bản thành công nhất" được giữ nguyên.
+- **Add âm:** không còn treo khi upload file đứng (báo lỗi sau 60 giây thay vì 10 phút); bản âm bị YouTube từ chối ngay sau khi add được tính là lỗi kèm lý do; ngôn ngữ đang xử lý hoặc bị YouTube chặn vì đã tồn tại thì không upload lại.
+- **Add âm:** lỗi không kèm thông báo giờ hiện tên lỗi thay vì để trống.
+
 ## v0.8.54 — 2026-12-05
 
 - **Lên lịch:** danh sách kênh được phân trang (24 / 48 / 96 kênh mỗi trang), chọn nhanh cả trang hoặc tất cả kênh đang lọc.
