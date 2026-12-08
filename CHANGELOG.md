@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.8.56 — 2026-12-08
+
+- **Auto add âm:** quét đủ video đang có bản âm lỗi. "Số video mỗi kênh" giờ là số video có bản lỗi được lấy về, tool quét tiếp các trang sau của kênh thay vì chỉ lọc trong N video đầu tiên.
+- **Auto add âm:** thêm tuỳ chọn "Add cả ngôn ngữ còn thiếu của kênh": ngoài các bản lỗi, video chưa từng có bản lồng tiếng của ngôn ngữ đã cài cho kênh cũng được lấy về và add ngôn ngữ đó.
+- **Add âm / Auto add âm:** bản âm lỗi vì video đã có bản lồng tiếng từ trước (TRACK_ALREADY_EXISTS) không còn bị coi là YouTube chặn: được xoá và add lại như mọi bản lỗi khác.
+
 ## v0.8.55 — 2026-12-07
 
 - **Add âm / Auto add âm:** thứ tự add giờ chọn một trong các cách: không ưu tiên, ưu tiên video public gần nhất, ưu tiên video ít bản thành công nhất, ưu tiên video có views 48h cao nhất (số liệu 48 giờ lấy từ YouTube Studio). Lịch và cấu hình cũ đang bật "ưu tiên video public gần nhất" hoặc "ít bản thành công nhất" được giữ nguyên.
