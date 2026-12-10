@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.8.57 — 2026-12-10
+
+- **Auto add âm:** lịch có thể chạy vào giờ cố định mỗi ngày (một hoặc nhiều mốc, ví dụ 08:00 và 20:30) thay vì theo chu kỳ N giờ. App tắt lúc đến giờ thì chạy bù một lần khi mở lại.
+- **Auto add âm:** khi bật "Add cả ngôn ngữ còn thiếu", mỗi lịch có thể dùng ngôn ngữ riêng cho mọi kênh của lịch thay vì ngôn ngữ đã cài cho từng kênh. Chỉ áp dụng cho lịch đó, ngôn ngữ của kênh giữ nguyên.
+
 ## v0.8.56 — 2026-12-08
 
 - **Auto add âm:** quét đủ video đang có bản âm lỗi. "Số video mỗi kênh" giờ là số video có bản lỗi được lấy về, tool quét tiếp các trang sau của kênh thay vì chỉ lọc trong N video đầu tiên.
