@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.8.62 — 2026-12-11
+
+- **Chọn kênh theo nhóm:** bộ chọn kênh (Phản hồi bình luận, Add âm, Set ads, Flow…) có thêm hàng ô tích theo nhóm. Tích vào nhóm nào là chọn luôn toàn bộ kênh của nhóm đó, tích được nhiều nhóm liên tiếp.
+- **Khởi động cùng Windows:** Cài đặt có mục mới "Tự mở 2T Lab khi đăng nhập Windows" (mặc định tắt). Bật lên để sau khi máy khởi động lại, app tự mở và các lịch Auto add âm chạy tiếp.
+
 ## v0.8.61 — 2026-12-11
 
 - **Tạo ảnh Flow:** sửa lỗi không tạo được ảnh/thumbnail bằng Google Flow ("app không gửi RPC") sau khi Flow đổi cách sinh ảnh. Bản cũ còn làm tốn quota vì Flow tự sinh ảnh rác ở mỗi lần thử, nên cập nhật sớm.
