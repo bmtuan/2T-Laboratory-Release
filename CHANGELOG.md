@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.8.61 — 2026-12-11
+
+- **Tạo ảnh Flow:** sửa lỗi không tạo được ảnh/thumbnail bằng Google Flow ("app không gửi RPC") sau khi Flow đổi cách sinh ảnh. Bản cũ còn làm tốn quota vì Flow tự sinh ảnh rác ở mỗi lần thử, nên cập nhật sớm.
+- **Tài khoản Flow:** đọc đúng loại tài khoản (Ultra / Pro / Normal) sau khi Flow bỏ nhãn cạnh avatar. "Làm mới phiên" giờ cập nhật luôn loại tài khoản khi gói thay đổi.
+
 ## v0.8.59 — 2026-12-11
 
 - **Thumbnail Flow:** cập nhật theo các model ảnh mới của Google Flow. Mặc định dùng Nano Banana 3 (ảnh 2K), hết quota thì tự chuyển sang Nano Banana 2.1 rồi Nano Banana 2 Lite. Không còn phụ thuộc Nano Banana Pro, model Flow sẽ gỡ ngày 22/12.
