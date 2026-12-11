@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.8.63 — 2026-12-11
+
+- **Chọn kênh:** bỏ hàng ô tích theo nhóm thêm ở bản 0.8.62; bộ chọn kênh trở lại như trước.
+- **AI viết tiêu đề / phản hồi bình luận:** khi model AI dùng hết giới hạn token, app báo rõ nguyên nhân thay cho lỗi "Phản hồi AI không đúng định dạng: Expecting value".
+- **AI với model mới:** sửa lỗi "AI HTTP 400" khi app gọi lại AI ở mức suy luận thấp nhất với model GPT‑6.
+
 ## v0.8.62 — 2026-12-11
 
 - **Chọn kênh theo nhóm:** bộ chọn kênh (Phản hồi bình luận, Add âm, Set ads, Flow…) có thêm hàng ô tích theo nhóm. Tích vào nhóm nào là chọn luôn toàn bộ kênh của nhóm đó, tích được nhiều nhóm liên tiếp.
