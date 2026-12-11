@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.8.58 — 2026-12-11
+
+- **License:** bật fake IP / VPN không còn làm mất license hay báo vượt số máy nữa. Lần đầu mở bản này nên tắt fake IP để app chuyển máy đã kích hoạt sang cách nhận diện mới.
+- **AI:** sửa lỗi "device_fingerprint must be longer than or equal to 8 characters" khi tạo tiêu đề lúc đang bật fake IP.
+- **Auto add âm:** lịch có ngôn ngữ riêng chỉ add đúng các ngôn ngữ của lịch. Track lỗi của ngôn ngữ khác vẫn được xoá nhưng không add lại.
+
 ## v0.8.57 — 2026-12-10
 
 - **Auto add âm:** lịch có thể chạy vào giờ cố định mỗi ngày (một hoặc nhiều mốc, ví dụ 08:00 và 20:30) thay vì theo chu kỳ N giờ. App tắt lúc đến giờ thì chạy bù một lần khi mở lại.
