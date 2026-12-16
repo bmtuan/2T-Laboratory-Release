@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.8.65 — 2026-12-16
+
+- **Thumbnail Lên lịch:** ID video YouTube gốc giờ được đọc từ tên file gốc mà Studio lưu, nên vẫn vẽ lại đúng thumbnail video gốc kể cả khi tiêu đề đã bị đổi ở lần chạy trước. Chỉ khi tên file không có ID mới xét tiêu đề, rồi mới tới ảnh Google.
+
 ## v0.8.64 — 2026-12-16
 
 - **Thumbnail khi lên lịch:** ở chế độ "Giống ảnh Google", nếu tên file gốc kết thúc bằng ID video YouTube gốc trong ngoặc vuông (ví dụ `… [vi] [z8J9fjKIGEM]`), app lấy thumbnail của video đó làm ảnh tham chiếu để vẽ lại. Không có ID hoặc không tải được thumbnail thì vẫn dùng ảnh Google như trước.
