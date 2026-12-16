@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.8.64 — 2026-12-16
+
+- **Thumbnail khi lên lịch:** ở chế độ "Giống ảnh Google", nếu tên file gốc kết thúc bằng ID video YouTube gốc trong ngoặc vuông (ví dụ `… [vi] [z8J9fjKIGEM]`), app lấy thumbnail của video đó làm ảnh tham chiếu để vẽ lại. Không có ID hoặc không tải được thumbnail thì vẫn dùng ảnh Google như trước.
+
 ## v0.8.63 — 2026-12-11
 
 - **Chọn kênh:** bỏ hàng ô tích theo nhóm thêm ở bản 0.8.62; bộ chọn kênh trở lại như trước.
