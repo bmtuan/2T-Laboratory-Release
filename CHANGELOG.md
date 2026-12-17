@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.8.66 — 2026-12-17
+
+- **Quét kênh:** khi Google đòi xác minh bảo mật sau đăng nhập, app chờ trang xác minh xử lý xong rồi tự thử lại thêm một lần. Nếu Google vẫn đòi, app chờ bạn hoàn tất xác minh trên cửa sổ Chrome (tối đa 5 phút) rồi tự quét tiếp các kênh còn lại.
+- **Quét kênh:** tài khoản còn kênh chưa qua xác minh giờ hiện "Quét lỗi" kèm lý do và hướng dẫn quét lại, không còn báo xong với chỉ 1 kênh. Các kênh đã lấy được vẫn được lưu.
+
 ## v0.8.65 — 2026-12-16
 
 - **Thumbnail Lên lịch:** ID video YouTube gốc giờ được đọc từ tên file gốc mà Studio lưu, nên vẫn vẽ lại đúng thumbnail video gốc kể cả khi tiêu đề đã bị đổi ở lần chạy trước. Chỉ khi tên file không có ID mới xét tiêu đề, rồi mới tới ảnh Google.
