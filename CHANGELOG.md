@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.8.68 — 2026-12-17
+
+- **Sidebar:** tốc độ mạng giờ hiện theo Mbps (cùng đơn vị với speedtest.net) thay cho MB/s. Tải xuống (↓) màu xanh lá, tải lên (↑) màu xanh dương cho dễ phân biệt.
+
 ## v0.8.67 — 2026-12-17
 
 - **Sidebar:** hiển thị thêm tốc độ tải xuống (↓) và tải lên (↑) của máy, cập nhật mỗi 2 giây. Đây là tốc độ mạng của cả máy, không riêng 2T Lab.
