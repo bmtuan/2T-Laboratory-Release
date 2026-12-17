@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.8.67 — 2026-12-17
+
+- **Sidebar:** hiển thị thêm tốc độ tải xuống (↓) và tải lên (↑) của máy, cập nhật mỗi 2 giây. Đây là tốc độ mạng của cả máy, không riêng 2T Lab.
+
 ## v0.8.66 — 2026-12-17
 
 - **Quét kênh:** khi Google đòi xác minh bảo mật sau đăng nhập, app chờ trang xác minh xử lý xong rồi tự thử lại thêm một lần. Nếu Google vẫn đòi, app chờ bạn hoàn tất xác minh trên cửa sổ Chrome (tối đa 5 phút) rồi tự quét tiếp các kênh còn lại.
