@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.8.69 — 2026-12-18
+
+- **Studio › Kênh:** thêm cột **Audio** cho biết kênh có tính năng nhiều bản âm thanh (multi-track audio) hay không: tích xanh là có, x đỏ là không. Bấm **Check Audio** để kiểm tra (không mở Chrome), bấm tiêu đề cột để sắp xếp, rê chuột vào biểu tượng để xem chi tiết.
+- **Studio › Kênh:** cột Cookie chỉ còn hiện Còn hạn / Hết hạn, cột Gmail chỉ còn hiện địa chỉ; ngày hết hạn, email khôi phục và lần quét cuối xem bằng cách rê chuột. Cột tên kênh gọn lại, cột Nhóm không còn cắt chữ "Chưa phân nhóm".
+- **Studio › Tài khoản:** thêm ô tìm kiếm theo gmail, tên, email khôi phục hoặc tên kênh của tài khoản.
+
 ## v0.8.68 — 2026-12-17
 
 - **Sidebar:** tốc độ mạng giờ hiện theo Mbps (cùng đơn vị với speedtest.net) thay cho MB/s. Tải xuống (↓) màu xanh lá, tải lên (↑) màu xanh dương cho dễ phân biệt.
