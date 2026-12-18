@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.9.0 — 2026-12-18
+
+- **Flow render (mới):** flow chỉ gồm hai bước **Ghép nhạc** và **Upload**. Nhạc được ghép liên tục vào footage rồi upload lên kênh, xong là dừng: không chờ YouTube xử lý, không xoá hay chỉnh gì thêm. Video nằm trên kênh ở dạng bản nháp riêng tư, tiêu đề là tên file nhạc.
+- **Flow render:** dùng chung một folder output cho mọi kênh; có tuỳ chọn nhạc ngẫu nhiên, chỉ ghép nhạc không upload, và xoá file output sau khi upload xong. Chạy lại sẽ bỏ qua video đã upload, video lỗi upload thì chạy tiếp từ bước Upload mà không render lại.
+
 ## v0.8.69 — 2026-12-18
 
 - **Studio › Kênh:** thêm cột **Audio** cho biết kênh có tính năng nhiều bản âm thanh (multi-track audio) hay không: tích xanh là có, x đỏ là không. Bấm **Check Audio** để kiểm tra (không mở Chrome), bấm tiêu đề cột để sắp xếp, rê chuột vào biểu tượng để xem chi tiết.
