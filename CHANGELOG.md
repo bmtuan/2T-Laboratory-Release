@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.9.1 — 2026-12-19
+
+- **Sửa lỗi cookie kênh hết hạn sau khoảng 2 giờ:** từ 18/12 Google gắn phiên đăng nhập với trình duyệt đã đăng nhập, nên cookie app lấy về chết khoảng 2 giờ sau khi quét. Bản này đăng nhập theo cách không bị gắn, cookie dùng được lâu như trước. Các kênh quét trong ngày 18/12 bằng bản cũ cần **quét lại một lần**.
+- **Sửa lỗi một số kênh báo hết hạn dù tài khoản vẫn đăng nhập:** các kênh cùng một tài khoản giờ luôn dùng chung bộ cookie mới nhất. Trước đây làm mới một kênh có thể khiến các kênh còn lại của tài khoản đó báo "Cookie kênh đã hết hạn"; những kênh như vậy tự dùng lại được sau khi cập nhật, không cần đăng nhập lại.
+- Nếu Google vẫn gắn phiên với trình duyệt, app giữ Chrome chạy ẩn để gia hạn cookie trong lúc app đang mở.
+
 ## v0.9.0 — 2026-12-18
 
 - **Flow render (mới):** flow chỉ gồm hai bước **Ghép nhạc** và **Upload**. Nhạc được ghép liên tục vào footage rồi upload lên kênh, xong là dừng: không chờ YouTube xử lý, không xoá hay chỉnh gì thêm. Video nằm trên kênh ở dạng bản nháp riêng tư, tiêu đề là tên file nhạc.
