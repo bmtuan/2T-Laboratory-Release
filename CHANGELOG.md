@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.9.3 — 2026-12-22
+
+**Sửa lỗi tạo thumbnail báo "Executable doesn't exist … playwright install".**
+
+- App giờ mở đúng Google Chrome đã cài trên máy; nếu không mở được thì hiện đúng nguyên nhân thay vì thông báo "playwright install" khó hiểu.
+- Tự đóng cửa sổ Chrome ẩn còn sót của tài khoản ChatGPT (do app bị tắt giữa chừng) trước khi tạo ảnh — trước đây trường hợp này làm tạo ảnh thất bại.
+- Máy chưa cài Google Chrome sẽ được báo rõ để cài.
+
 ## v0.9.2 — 2026-12-22
 
 - **Sửa lỗi tạo thumbnail bằng ChatGPT thất bại khi ChatGPT hiện màn "Verify you are human":** sau vài ngày, Cloudflare yêu cầu xác minh lại và app không tự qua được, nên tạo ảnh báo lỗi chờ quá 60 giây dù tài khoản vẫn đăng nhập. Bản này tự xin lại quyền truy cập (khoảng 15 giây, chạy ẩn) rồi tạo ảnh tiếp, không cần đăng nhập lại.
