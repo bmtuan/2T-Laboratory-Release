@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.9.2 — 2026-12-22
+
+- **Sửa lỗi tạo thumbnail bằng ChatGPT thất bại khi ChatGPT hiện màn "Verify you are human":** sau vài ngày, Cloudflare yêu cầu xác minh lại và app không tự qua được, nên tạo ảnh báo lỗi chờ quá 60 giây dù tài khoản vẫn đăng nhập. Bản này tự xin lại quyền truy cập (khoảng 15 giây, chạy ẩn) rồi tạo ảnh tiếp, không cần đăng nhập lại.
+- Nếu vẫn không qua được, app báo rõ "ChatGPT đang yêu cầu xác minh (Cloudflare)" để bạn thêm lại tài khoản.
+
 ## v0.9.1 — 2026-12-19
 
 - **Sửa lỗi cookie kênh hết hạn sau khoảng 2 giờ:** từ 18/12 Google gắn phiên đăng nhập với trình duyệt đã đăng nhập, nên cookie app lấy về chết khoảng 2 giờ sau khi quét. Bản này đăng nhập theo cách không bị gắn, cookie dùng được lâu như trước. Các kênh quét trong ngày 18/12 bằng bản cũ cần **quét lại một lần**.
