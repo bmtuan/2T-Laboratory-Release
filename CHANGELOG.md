@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.9.4 — 2026-12-23
+
+**Sửa lỗi Licensify Hub báo "Lỗi đọc số" cho mọi kênh.**
+
+- Từ ngày 21/12, YouTube Studio thay đổi cách cung cấp số liệu nên app không còn đọc được lượt xem, doanh thu, sub và giờ xem của kênh. Bản này đọc số liệu theo cách mới của Studio.
+- Sau khi cập nhật, app tự gửi lại 35 ngày gần nhất nên những ngày bị thiếu từ 21/12 sẽ được bù đủ trên Hub.
+- Số liệu theo tháng của kênh gửi lên Licensify cũng hoạt động lại.
+- Kênh báo "hết phiên đăng nhập" vẫn cần đăng nhập lại như trước.
+
 ## v0.9.3 — 2026-12-22
 
 **Sửa lỗi tạo thumbnail báo "Executable doesn't exist … playwright install".**
