@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.9.5 — 2026-12-25
+
+**Sửa lỗi không làm mới được kênh, Chrome mở lên báo "bạn không có quyền xem trang này".**
+
+- Khi mã xác minh của kênh hết hạn, app mở Chrome để lấy mã mới nhưng Chrome lại vào nhầm kênh khác cùng tài khoản nên YouTube Studio từ chối. Bản này luôn chuyển sang đúng kênh trước khi lấy mã.
+- Các kênh đang bị lỗi này sẽ tự chạy lại được sau khi cập nhật, không cần đăng nhập lại.
+- Nếu kênh đã bị xóa hoặc không còn thuộc tài khoản đã lưu, app báo rõ lý do ngay thay vì báo hết thời gian chờ.
+- Kênh báo "hết phiên đăng nhập" vẫn cần đăng nhập lại như trước.
+
 ## v0.9.4 — 2026-12-23
 
 **Sửa lỗi Licensify Hub báo "Lỗi đọc số" cho mọi kênh.**
