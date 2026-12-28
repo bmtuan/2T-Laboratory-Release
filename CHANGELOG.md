@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.9.6 — 2026-12-28
+
+**Tạo ảnh thumbnail bằng Muse, và dùng nhiều loại tài khoản AI cùng lúc để chạy nhanh hơn.**
+
+- Thêm Muse làm nguồn tạo ảnh thumbnail, bên cạnh Flow · Veo và ChatGPT. Bạn nhập tài khoản Muse ở trang Tài khoản AI, app tự chọn tài khoản còn dùng được và cho tài khoản hết lượt nghỉ.
+- Khi lên lịch, có thể chọn nhiều nguồn tạo ảnh cùng lúc. App chia ảnh cho các nguồn và tự chuyển sang nguồn khác nếu một nguồn bị lỗi.
+- Muse chạy tối đa 10 tài khoản cùng lúc, bạn có thể chỉnh số này từ 1 đến 50.
+- Trang Tài khoản AI chia thành từng tab cho mỗi loại tài khoản. Prompt thumbnail giờ là một trang riêng, nằm ở tab đầu tiên.
+- Có nút xóa tất cả tài khoản Muse.
+
 ## v0.9.5 — 2026-12-25
 
 **Sửa lỗi không làm mới được kênh, Chrome mở lên báo "bạn không có quyền xem trang này".**
