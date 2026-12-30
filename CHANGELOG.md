@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.9.8 — 2026-12-30
+
+- Release v0.9.8
+- fix: Muse báo lỗi 401 hoặc không kết nối được khi tạo thumbnail
+  - Phiên Muse cũ bị từ chối (401/403): tự làm mới phiên rồi thử lại, chỉ
+    báo nạp lại cookie khi vẫn bị từ chối.
+  - Mạng chập chờn: thử kết nối lại thêm 2 lần trước khi báo lỗi.
+  - Kiểm tra tài khoản: giữ cookie vừa được làm mới kể cả khi kiểm tra lỗi.
+
 ## v0.9.7 — 2026-12-30
 
 **Sửa lỗi thumbnail của video này bị gắn nhầm sang video khác.**
