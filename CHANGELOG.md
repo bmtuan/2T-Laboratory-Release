@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.9.7 — 2026-12-30
+
+**Sửa lỗi thumbnail của video này bị gắn nhầm sang video khác.**
+
+- Tạo thumbnail bằng ChatGPT: app không còn gửi nhầm nội dung của video trước khi lần tạo trước bị lỗi giữa chừng.
+- Tạo thumbnail bằng Muse: app không còn lấy nhầm ảnh về muộn của video khác. Khi không chắc ảnh thuộc video nào, app thử lại bằng tài khoản hoặc nguồn khác, nên đôi lúc có thể lâu hơn.
+- Video đã lên lịch với thumbnail sai không tự đổi lại, bạn cần kiểm tra và thay thumbnail cho các video đó.
+
 ## v0.9.6 — 2026-12-28
 
 **Tạo ảnh thumbnail bằng Muse, và dùng nhiều loại tài khoản AI cùng lúc để chạy nhanh hơn.**
