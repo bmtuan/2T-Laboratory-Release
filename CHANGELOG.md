@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.9.9 — 2026-12-31
+
+**Thêm tác vụ Đổi SEO: thay từ khóa trong tiêu đề và mô tả của nhiều video cùng lúc.**
+
+- Quét video của các kênh hoặc dán ID / link video, nhập từ khóa cần tìm và từ khóa thay thế, xem trước tiêu đề mới rồi chạy. Tác vụ nằm ở menu bên trái, dưới Chèn quảng cáo.
+- Có thể chỉ đổi tiêu đề, chỉ đổi mô tả, và chọn thay chỗ đầu tiên hoặc mọi chỗ xuất hiện.
+- Video không có từ khóa được giữ nguyên. Tiêu đề mới dài quá 100 ký tự thì app báo lỗi và không gửi lên YouTube.
+- Lên lịch: tiêu đề do AI viết giờ ghi năm 2027.
+
 ## v0.9.8 — 2026-12-30
 
 - Release v0.9.8
